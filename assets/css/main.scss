@@ -41,3 +41,35 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+.publication-list {
+  margin: 1rem 0 1.5rem;
+}
+
+.publication-item {
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  column-gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.publication-venue {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.publication-title {
+  font-weight: 700;
+}
+
+.publication-authors,
+.publication-links {
+  margin-top: 0.2rem;
+}
+
+@media (max-width: 480px) {
+  .publication-item {
+    grid-template-columns: 1fr;
+    row-gap: 0.2rem;
+  }
+}
