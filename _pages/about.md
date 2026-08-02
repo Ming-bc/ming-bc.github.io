@@ -14,7 +14,7 @@ I am a final-year PhD candidate in Computer Science at [Chongqing University](ht
 
 ## Research
 
-My research focuses on real-world cryptography, with an emphasis on balancing privacy, accountability, and practical deployment. I approach cryptography from the following perspective:
+My research focuses on applied cryptography, developing practical solutions to real-world challenges in privacy and accountability. I approach cryptography from the following perspective:
 
 > "Cryptography rearranges power: it configures who can do what, from what. This makes cryptography an inherently political tool, and it confers on the field an intrinsically moral dimension."  
 > — *Phillip Rogaway, The Moral Character of Cryptographic Work*
