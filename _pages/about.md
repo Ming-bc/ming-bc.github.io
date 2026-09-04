@@ -21,8 +21,8 @@ My research focuses on applied cryptography, developing practical solutions to r
 
 Guided by this perspective, my work focuses on two directions:
 
-1. **Building privacy-preserving systems**.
-2. **Enhancing existing privacy-preserving systems with accountability**, while preserving their privacy guarantees.
+1. Building privacy-preserving systems.
+2. Enhancing existing privacy-preserving systems with accountability, while preserving their privacy guarantees.
 
 **Collaboration**: I welcome discussions on research ideas and potential collaborations. Please feel free to [reach out](mailto:zmwang.cs@gmail.com).
 
