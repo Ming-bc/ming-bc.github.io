@@ -10,7 +10,7 @@ redirect_from:
 
 ---
 
-I earned my PhD in Computer Science from [Chongqing University](https://www.cqu.edu.cn/), where I was advised by Prof. [Tao Xiang](https://faculty.cqu.edu.cn/txiang/en/index.htm). During my PhD, I was a visiting student at [Singapore Management University](https://www.smu.edu.sg/) under the supervision of Prof. [Guomin Yang](https://faculty.smu.edu.sg/profile/yang-guomin-6571). I also earned my bachelor's degree in Computer Science from Chongqing University.
+I am currently a postdoctoral researcher at [Singapore Management University (SMU)](https://www.smu.edu.sg/), working with Prof. [Guomin Yang](https://faculty.smu.edu.sg/profile/yang-guomin-6571). I earned my PhD in Computer Science from [Chongqing University](https://www.cqu.edu.cn/), advised by Prof. [Tao Xiang](https://faculty.cqu.edu.cn/txiang/en/index.htm). During my PhD, I was a visiting student at SMU under the supervision of Prof. Guomin Yang. I also earned my bachelor's degree in Computer Science from Chongqing University.
 
 ## Research
 

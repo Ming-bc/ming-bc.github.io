@@ -27,8 +27,8 @@ author:
   name             : "Zhongming Wang"
   pronouns         : # example: "she/her"  
   bio              : "“We work to better ourselves and the rest of humanity.”— Jean-Luc Picard, <cite>Star Trek: First Contact</cite>"
-  location         : "Chongqing, China"
-  employer         : "Chongqing University"
+  location         : "Singapore"
+  # employer         : "Singapore Management University"
   uri              : # URL
   email            : "zmwang.cs@gmail.com" 
 
