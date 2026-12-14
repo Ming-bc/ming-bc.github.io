@@ -46,30 +46,45 @@
   margin: 1rem 0 1.5rem;
 }
 
-.publication-item {
-  display: grid;
-  grid-template-columns: 6.25rem minmax(0, 1fr);
-  column-gap: 0.75rem;
-  margin-bottom: 1.25rem;
-}
-
-.publication-venue {
-  font-weight: 700;
-  white-space: nowrap;
+.publication-entry + .publication-entry {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--global-border-color);
+  border-top-color: color-mix(in srgb, var(--global-text-color) 18%, var(--global-bg-color));
 }
 
 .publication-title {
+  margin: 0;
+  font-size: 1em;
   font-weight: 700;
+  line-height: 1.4;
 }
 
-.publication-authors,
+.publication-venue {
+  font-size: 0.86em;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.publication-authors {
+  margin-top: 0.25rem;
+  color: color-mix(in srgb, var(--global-text-color) 80%, var(--global-bg-color));
+  font-size: 0.9em;
+}
+
+.publication-authors strong {
+  color: var(--global-text-color);
+}
+
 .publication-links {
-  margin-top: 0.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 0.8em;
+  margin-top: 0.35rem;
+  font-size: 0.82em;
+  font-weight: 600;
 }
 
-@media (max-width: 480px) {
-  .publication-item {
-    grid-template-columns: 1fr;
-    row-gap: 0.2rem;
-  }
+.publication-links a {
+  text-underline-offset: 0.15em;
 }
