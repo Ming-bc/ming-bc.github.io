@@ -47,22 +47,22 @@
 }
 
 .publication-entry + .publication-entry {
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--global-border-color);
-  border-top-color: color-mix(in srgb, var(--global-text-color) 18%, var(--global-bg-color));
+  margin-top: 1.25rem;
 }
 
 .publication-title {
-  margin: 0;
-  font-size: 1em;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.4;
+}
+
+.publication-title h3 {
+  display: inline;
+  margin: 0;
+  font: inherit;
 }
 
 .publication-venue {
   font-size: 0.86em;
-  font-weight: 650;
   white-space: nowrap;
 }
 
@@ -72,17 +72,12 @@
   font-size: 0.9em;
 }
 
-.publication-authors strong {
-  color: var(--global-text-color);
-}
-
 .publication-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25em 0.8em;
   margin-top: 0.35rem;
   font-size: 0.82em;
-  font-weight: 600;
 }
 
 .publication-links a {
