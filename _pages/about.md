@@ -48,7 +48,7 @@ Guided by this perspective, my work focuses on two directions:
       <span class="publication-venue">[NDSS'26]</span>&nbsp;Abuse Resistant Traceability with Minimal Trust for Encrypted Messaging Systems
     </h3>
     <div class="publication-authors"><u>Zhongming Wang</u>, Tao Xiang, Xiaoguo Li, Guomin Yang, Biwen Chen, Ze Jiang, Jiacheng Wang, Chuan Ma, Robert H. Deng</div>
-    <div class="publication-links"><a href="https://www.ndss-symposium.org/ndss-paper/abuse-resistant-traceability-with-minimal-trust-for-encrypted-messaging-systems/">[paper]</a> <a href="https://eprint.iacr.org/2025/2187">[eprint]</a> <a href="https://github.com/Ming-bc/trace-ruler">[code]</a></div>
+    <div class="publication-links"><a href="https://www.ndss-symposium.org/ndss-paper/abuse-resistant-traceability-with-minimal-trust-for-encrypted-messaging-systems/">[paper]</a> <a href="https://eprint.iacr.org/2025/2187">[full version]</a> <a href="https://github.com/Ming-bc/trace-ruler">[code]</a></div>
   </article>
 
   <article class="publication-entry">
@@ -56,7 +56,7 @@ Guided by this perspective, my work focuses on two directions:
       <span class="publication-venue">[NDSS'25]</span>&nbsp;Impact Tracing: Identifying the Culprit of Misinformation in Encrypted Messaging Systems
     </h3>
     <div class="publication-authors"><u>Zhongming Wang</u>, Tao Xiang, Xiaoguo Li, Biwen Chen, Guomin Yang, Chuan Ma, Robert H. Deng</div>
-    <div class="publication-links"><a href="https://www.ndss-symposium.org/ndss-paper/impact-tracing-identifying-the-culprit-of-misinformation-in-encrypted-messaging-systems/">[paper]</a> <a href="https://eprint.iacr.org/2024/2027">[eprint]</a> <a href="https://github.com/Ming-bc/impact-tracing">[code]</a></div>
+    <div class="publication-links"><a href="https://www.ndss-symposium.org/ndss-paper/impact-tracing-identifying-the-culprit-of-misinformation-in-encrypted-messaging-systems/">[paper]</a> <a href="https://eprint.iacr.org/2024/2027">[full version]</a> <a href="https://github.com/Ming-bc/impact-tracing">[code]</a></div>
   </article>
 
   <article class="publication-entry">
