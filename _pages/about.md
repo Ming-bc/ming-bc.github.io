@@ -36,12 +36,12 @@ Guided by this perspective, my work focuses on two directions:
     <div class="publication-authors"><u>Zhongming Wang</u>, Tao Xiang, Xiaoguo Li, Biwen Chen, Chuan Ma, Jialing He, Guomin Yang</div>
   </article>
 
-  <!-- <article class="publication-entry">
+  <article class="publication-entry">
     <h3 class="publication-title">
       <span class="publication-venue">[NDSS'27]</span>&nbsp;Multi-Regulator Content Detection: Lightweight, Scalable, and Collusion-Resilient
     </h3>
     <div class="publication-authors">Ze Jiang, Biwen Chen, <u>Zhongming Wang</u>, Xiaoguo Li, Chuan Ma, Tao Xiang, Guomin Yang</div>
-  </article> -->
+  </article>
 
   <article class="publication-entry">
     <h3 class="publication-title">
