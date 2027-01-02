@@ -42,6 +42,10 @@
     "vendor/font-awesome/brands"
 ;
 
+#selected-publications {
+  scroll-margin-top: $masthead-height;
+}
+
 .publication-list {
   margin: 1rem 0 1.5rem;
 }
@@ -55,11 +59,7 @@
   font: inherit;
   font-weight: 600;
   line-height: 1.4;
-}
-
-.publication-venue {
-  font-size: 0.86em;
-  white-space: nowrap;
+  text-wrap: pretty;
 }
 
 .publication-authors {
@@ -68,14 +68,37 @@
   font-size: 0.9em;
 }
 
-.publication-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25em 0.8em;
-  margin-top: 0.35rem;
-  font-size: 0.82em;
+.publication-authors span {
+  display: inline-block;
+  max-width: 100%;
 }
 
-.publication-links a {
+.publication-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25em 0.8em;
+  margin-top: 0.35rem;
+  font-size: 0.86em;
+}
+
+.publication-venue {
+  font-style: italic;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.publication-meta a {
+  white-space: nowrap;
+}
+
+.page__content--home a {
+  color: color-mix(in srgb, var(--global-base-color) 60%, var(--global-text-color));
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
   text-underline-offset: 0.15em;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration-color: currentColor;
+  }
 }

@@ -28,44 +28,6 @@ Guided by this perspective, my work focuses on two directions:
 
 ## Selected Publications
 
-<div class="publication-list">
-  <article class="publication-entry">
-    <h3 class="publication-title">
-      <span class="publication-venue">[USENIX Sec'27]</span>&nbsp;Phosphor: Client-Side Scanning with Public Accountability
-    </h3>
-    <div class="publication-authors"><u>Zhongming Wang</u>, Xiaoguo Li, Tao Xiang, Biwen Chen, Chuan Ma, Jialing He, Guomin Yang</div>
-  </article>
-
-  <article class="publication-entry">
-    <h3 class="publication-title">
-      <span class="publication-venue">[NDSS'27]</span>&nbsp;Multi-Regulator Content Detection: Lightweight, Scalable, and Collusion-Resilient
-    </h3>
-    <div class="publication-authors">Ze Jiang, Biwen Chen, <u>Zhongming Wang</u>, Xiaoguo Li, Chuan Ma, Tao Xiang, Guomin Yang</div>
-  </article>
-
-  <article class="publication-entry">
-    <h3 class="publication-title">
-      <span class="publication-venue">[NDSS'26]</span>&nbsp;Abuse Resistant Traceability with Minimal Trust for Encrypted Messaging Systems
-    </h3>
-    <div class="publication-authors"><u>Zhongming Wang</u>, Tao Xiang, Xiaoguo Li, Guomin Yang, Biwen Chen, Ze Jiang, Jiacheng Wang, Chuan Ma, Robert H. Deng</div>
-    <div class="publication-links"><a href="https://www.ndss-symposium.org/ndss-paper/abuse-resistant-traceability-with-minimal-trust-for-encrypted-messaging-systems/">[paper]</a> <a href="https://eprint.iacr.org/2025/2187">[full version]</a> <a href="https://github.com/Ming-bc/trace-ruler">[code]</a></div>
-  </article>
-
-  <article class="publication-entry">
-    <h3 class="publication-title">
-      <span class="publication-venue">[NDSS'25]</span>&nbsp;Impact Tracing: Identifying the Culprit of Misinformation in Encrypted Messaging Systems
-    </h3>
-    <div class="publication-authors"><u>Zhongming Wang</u>, Tao Xiang, Xiaoguo Li, Biwen Chen, Guomin Yang, Chuan Ma, Robert H. Deng</div>
-    <div class="publication-links"><a href="https://www.ndss-symposium.org/ndss-paper/impact-tracing-identifying-the-culprit-of-misinformation-in-encrypted-messaging-systems/">[paper]</a> <a href="https://eprint.iacr.org/2024/2027">[full version]</a> <a href="https://github.com/Ming-bc/impact-tracing">[code]</a></div>
-  </article>
-
-  <article class="publication-entry">
-    <h3 class="publication-title">
-      <span class="publication-venue">[ProvSec'21]</span>&nbsp;Public-Key-Based Searchable Encryption with Fine-Grained Sender Permission Control
-    </h3>
-    <div class="publication-authors"><u>Zhongming Wang</u>, Biwen Chen, Tao Xiang, Lu Zhou, Hongyang Yan, Jin Li</div>
-    <div class="publication-links"><a href="https://link.springer.com/chapter/10.1007/978-3-030-90402-9_1">[paper]</a></div>
-  </article>
-</div>
+{% include selected-publications.html %}
 
 A complete list can be found in [Google Scholar](https://scholar.google.com/citations?user=rJviuJsAAAAJ).

@@ -1,0 +1,35 @@
+{% capture source %}{% include selected-publications.md %}{% endcapture %}
+{% assign entries = source | split: '### ' %}
+{% capture newline %}
+{% endcapture %}
+<div class="publication-list">
+  {% for entry in entries offset:1 %}
+    {% assign heading = entry | split: newline | first %}
+    {% assign prefix = heading | split: ']' | first | append: ']' %}
+    {% assign venue = prefix | remove: '[' | remove: ']' %}
+    {% assign title = heading | remove_first: prefix | strip %}
+    {% assign body = entry | remove_first: heading | strip %}
+    {% assign byline = body | split: newline | first %}
+    {% assign authors = byline | split: ',' %}
+    {% assign links = body | remove_first: byline | strip %}
+
+    <article class="publication-entry">
+      <h3 class="publication-title">{{ title | escape }}</h3>
+      <div class="publication-authors">
+        {% for author in authors %}
+          {%- assign name = author | strip -%}
+          <span>
+            {%- if name == site.author.name %}<u>{{ name | escape }}</u>{% else %}{{ name | escape }}{% endif -%}
+            {%- unless forloop.last %},{% endunless -%}
+          </span>
+        {% endfor %}
+      </div>
+      <div class="publication-meta">
+        <span class="publication-venue">{{ venue | escape }}</span>
+        {% if links != empty %}
+          {{ links | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+        {% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</div>
